@@ -9,7 +9,6 @@ public class Principal {
         libro2.mostrarInfo();
         libro2.setNumeroPaginas(450); // Modifica un atributo
         System.out.println("El título del libro2 es: " + libro2.getTitulo());
-        System.out.println("Total de libros creados: " + Libro.getTotalLibros()); //
-        Accede al método estático
+        System.out.println("Total de libros creados: " + Libro.getTotalLibros()); //Accede al método estático
     }
 }

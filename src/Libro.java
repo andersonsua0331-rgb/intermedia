@@ -32,13 +32,10 @@ public class Libro {
     }
 
     public void setNumeroPaginas(int paginas) {
-        this.numeroPaginas
-                = paginas; 
-
-
+        this.numeroPaginas= paginas;
+    }
     public void mostrarInfo() {
-        System.out.println("'" + titulo + "' por " + autor + " (" + numeroPaginas + "
-páginas). ISBN:" + isbn);
+        System.out.println("'" + titulo + "' por " + autor + " (" + numeroPaginas + "páginas). ISBN:" + isbn);
  }
  public static int getTotalLibros() {
         return contadorLibros;
